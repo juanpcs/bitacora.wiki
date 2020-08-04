@@ -1,6 +1,7 @@
 # Bitacora-Datos II
 
 * Instituto Tecnológico de Costa Rica
+* Curso: Algoritmos y Estructuras de datos II
 
 * Estudiante: Juan Pablo Carrillo Salazar.
 * Profesor: Luis Diego Noguera.
